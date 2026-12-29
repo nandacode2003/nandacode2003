@@ -1,112 +1,36 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./light.svg" width="100%" alt="Spandan Kumar Nanda: AI/ML and GenAI engineer building agentic AI and RAG systems, CSE student at C.V. Raman Global University, Bhubaneswar, and youth policy delegate.">
-</picture>
-
-<h3 align="center">Building GenAI &amp; Agentic AI Systems · Policy Making for a Practical India</h3>
-<p align="center"><i>My context window keeps growing.</i></p>
-
----
-
-### 🙏 Namaskar, I'm Spandan
-
-While most of my batch was presenting AI-generated case studies to professors, I was presenting AI-driven policy solutions to a Union Minister.
-
-I started learning through AI itself, asking questions until things clicked, and I still love to explore whatever comes next. That curiosity became:
-
-- a **deep learning model** that detects peptic ulcers from endoscopy images to help doctors catch what's easy to miss,
-- an **enterprise RAG system** built so students like me can understand RAG without the struggle I went through,
-- and an **education policy pitch** that took me to the Lok Sabha as Odisha's only delegate.
-
-Every one of them taught me the same simple thing: **a system nobody can explain is a system nobody approves.**
-
-> Practicality, trust, and responsibility with a Gen Z mindset. That's what I've learned, and that's what I preach.
-
----
-
-### 🎯 Focus
-
-**Generative AI** · **Agentic AI** · **RAG** · **LLM applications** · **AI guardrails & evaluation** · **Deep learning for healthcare**
-
-🔭 **Currently exploring:** Deep Agents · vectorless RAG · context rag · Dev AI
-
----
-
-### 🛠️ Featured Projects
-
-#### [Enterprise Agentic RAG Pipeline](https://github.com/nandacode2003/Enterprise-Rag)
-
-Built so students like me can see RAG work end to end instead of fighting it alone. It is a **planner → retriever → responder** agent that:
-
-- remembers each conversation,
-- reranks results to cut through noisy documents,
-- blocks jailbreaks and prompt injections before retrieval,
-- falls back from OpenAI to Anthropic when a call fails,
-- and cites every source it uses.
-
-`LangGraph` `FastAPI` `Qdrant` `Jina AI` `NeMo Guardrails` `RAGAS` `Redis` `Prometheus` `Streamlit`
-
-#### [Peptic Ulcer Detection from Endoscopic Images](https://github.com/nandacode2003/Peptic_Ulcer_Detection)
-
-A deep learning assistant for doctors that flags peptic ulcers in endoscopy images. An ensemble of three CNNs reaches **98.0% accuracy** and **99.0% recall**, tuned so it rarely misses a real ulcer.
-
-`Python` `TensorFlow` `scikit-learn`
-
----
-
-### 🇮🇳 Beyond the Code
-
-| Role | Where | When |
-|---|---|---|
-| **Odisha Representative**: one of 36 delegates picked nationally, and the only one from Odisha | Know Your Leaders Conclave, Lok Sabha | 2026 |
-| **National Delegate**: pitched an education reform proposal (*Ek Bharat Shreshtha Shiksha*) to the Union Education Minister and a rural employment proposal (*VB-GRAM-G*) | Viksit Bharat Young Leaders Dialogue, Bharat Mandapam | 2025–26 |
-| **Youth MLA, 2nd term**: broke down the Yuva Shakti Union Budget and what it means for young people | Viksit Bharat Youth Parliament, Odisha | 2025–26 |
-| **Youth Icon**: Youth in Policy Making and Nasha Mukt Bharat | Khordha District, nominated by the Ministry of Youth Affairs &amp; Sports | |
-
----
-
-### 🧰 Engineering Stack
-
-| | |
-|---|---|
-| **Languages** | Python · SQL · C |
-| **GenAI / Agents** | LangGraph · LangChain · Hugging Face · RAGAS · NeMo Guardrails |
-| **ML / DL** | TensorFlow · PyTorch · scikit-learn · NumPy · Pandas |
-| **Vector &amp; Data Stores** | Qdrant · FAISS · Redis · MongoDB · SQL |
-| **Backend &amp; Ops** | FastAPI · Docker · Prometheus · Git · GitHub |
-| **Visualization** | Matplotlib · Seaborn · Streamlit |
-
----
-
-### 🎓 Education
-
-- **B.Tech, Computer Science &amp; Engineering**, C.V. Raman Global University, Bhubaneswar · 2027 · CGPA 8.4
-- **Class XII (CBSE)**, D.A.V. Public School, CDA-6, Cuttack · 93.4%
-
----
-
-### 📊 GitHub Activity
+<a href="https://www.spandanwho.in"><img src="./banner.svg" width="100%" alt="Spandan, written as a sound wave in English, Hindi and Odia. Mic drops and MLOps. Portfolio: spandanwho.in"></a>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nandacode2003&show_icons=true&hide_border=false&bg_color=1C2550&title_color=F0704A&text_color=F6EAD3&icon_color=E9B44C&border_color=E9B44C&ring_color=F0704A">
-    <img height="165" alt="Spandan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=nandacode2003&show_icons=true&hide_border=false&bg_color=FBF4E6&title_color=C2401C&text_color=2A1B10&icon_color=A86D0E&border_color=D99A2B&ring_color=C2401C">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nandacode2003&layout=compact&hide_border=false&bg_color=1C2550&title_color=F0704A&text_color=F6EAD3&border_color=E9B44C">
-    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandacode2003&layout=compact&hide_border=false&bg_color=FBF4E6&title_color=C2401C&text_color=2A1B10&border_color=D99A2B">
-  </picture>
+  <a href="https://www.spandanwho.in"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.spandanwho.in/resume.pdf"><b>Resume</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/spandannanda"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:spandannanda3@gmail.com"><b>Email</b></a>
 </p>
 
----
+### Namaskar, I'm Spandan Kumar Nanda 🙏
 
-### 🤝 Connect
+*Spandan* means pulse. I build AI systems that people can open and use, and I speak on youth policy. Both taught me the same thing: **a system nobody can explain is a system nobody approves.**
 
-<p>
-  <a href="https://www.linkedin.com/in/spandannanda">LinkedIn</a> ·
-  <a href="mailto:spandannanda3@gmail.com">spandannanda3@gmail.com</a> ·
-  <a href="https://github.com/nandacode2003">GitHub</a>
-</p>
+## Projects
 
-<sub>Banner: Odisha Pattachitra × engineering blueprint, with an ASCII portrait drawn over the Konark wheel. Pure SVG + SMIL, no JavaScript.</sub>
+| Project | What it does | See it |
+|---|---|---|
+| **RedLine** | Tests changes to an AI agent's prompt and blocks the merge when something keeps breaking. | [Live](https://redline.spandanwho.in)&nbsp;·&nbsp;[Repo](https://github.com/nandacode2003/redline-agent-gate) |
+| **NeedToKnow** | A company assistant that answers only from documents you are allowed to read. | [Live](https://needtoknow.spandanwho.in) |
+| **FirstSlip** | Reads handwritten maths and finds the first line that went wrong. | [Live](https://firstslip.spandanwho.in) |
+| **AntraLens** | Flags peptic ulcers in endoscopy images and shows where it looked. A research prototype by a team of four. | [Live](https://antralens.spandanwho.in)&nbsp;·&nbsp;[Repo](https://github.com/nandacode2003/AntraLens) |
+| **Enterprise RAG** | Answers questions from your documents and cites its sources. | [Repo](https://github.com/nandacode2003/Enterprise-Rag) |
+
+Demo videos are on [my portfolio](https://www.spandanwho.in).
+
+## Beyond the code
+
+- **Know Your Leaders Conclave, Lok Sabha, 2026:** Odisha's representative, one of 36 young people chosen nationally.
+- **Viksit Bharat Young Leaders Dialogue, 2026:** presented an education reform proposal to the Union Education Minister.
+- **Youth Icon, Khordha and Cuttack districts, 2026:** nominated by the Ministry of Youth Affairs and Sports.
+
+## What I work with
+
+LangGraph · RAG · LLM evaluation · TensorFlow · Python · FastAPI · PostgreSQL · Next.js · Docker · GitHub Actions
+
+B.Tech in Computer Science and Engineering, C.V. Raman Global University, Bhubaneswar, class of 2027
